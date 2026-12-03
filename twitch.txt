@@ -1,0 +1,16 @@
+www.twitch.tv##.prime-offers.glFavL.Layout-sc-1xcs6mc-0 > .iSRtqO.Layout-sc-1xcs6mc-0 .bohlnR.InjectLayout-sc-1i43xsx-0 .jcYIUn.ScButtonIcon-sc-9yap0r-0.eBQIRH.ScCoreButton-sc-ocjdkq-0
+www.twitch.tv##.glFavL.Layout-sc-1xcs6mc-0 > .iSRtqO.Layout-sc-1xcs6mc-0 > div > .bohlnR.InjectLayout-sc-1i43xsx-0 > .jcYIUn.ScButtonIcon-sc-9yap0r-0.eBQIRH.ScCoreButton-sc-ocjdkq-0
+www.twitch.tv##.eUMzrk.Layout-sc-1xcs6mc-0 > .bohlnR.InjectLayout-sc-1i43xsx-0 > .jcYIUn.ScButtonIcon-sc-9yap0r-0.eBQIRH.ScCoreButton-sc-ocjdkq-0
+www.twitch.tv##.frplMf.Layout-sc-1xcs6mc-0 > .iSRtqO.Layout-sc-1xcs6mc-0 > div > .bohlnR.InjectLayout-sc-1i43xsx-0 > .jcYIUn.ScButtonIcon-sc-9yap0r-0.eBQIRH.ScCoreButton-sc-ocjdkq-0
+www.twitch.tv##.gJcbHk.Layout-sc-1xcs6mc-0 > .jcYIUn.ScButtonIcon-sc-9yap0r-0.eBQIRH.ScCoreButton-sc-ocjdkq-0
+www.twitch.tv##.bohlnR.InjectLayout-sc-1i43xsx-0 > .jRpFkX.ScCoreButton-sc-ocjdkq-0
+www.twitch.tv##.InjectLayout-sc-1i43xsx-0.jRpFkX.ScCoreButton-sc-ocjdkq-0 > .bfhate.ScCoreButtonLabel-sc-s7h2b7-0
+www.twitch.tv##.about-section__panel--content.fVtlGP.Layout-sc-1xcs6mc-0
+www.twitch.tv##.kBZhWz.Layout-sc-1xcs6mc-0 > .jRpFkX.ScCoreButton-sc-ocjdkq-0
+www.twitch.tv##.hZDKVL.Layout-sc-1xcs6mc-0 > .jRpFkX.ScCoreButton-sc-ocjdkq-0
+www.twitch.tv##.dbwBNW.Layout-sc-1xcs6mc-0
+www.twitch.tv##.storiesLeftNavSection--TTJzc.dQMmwU.Layout-sc-1xcs6mc-0 > button
+www.twitch.tv##div.side-nav-section.dQMmwU.Layout-sc-1xcs6mc-0:nth-of-type(4)
+www.twitch.tv##div.TWzSh.Layout-sc-1xcs6mc-0:nth-of-type(1)
+www.twitch.tv##.featured-content-carousel.boNMcM.Layout-sc-1xcs6mc-0
+www.twitch.tv##.common-centered-column > .skip-to-target.Layout-sc-1xcs6mc-0
